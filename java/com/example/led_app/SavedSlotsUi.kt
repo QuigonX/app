@@ -38,16 +38,23 @@ object SavedSlotsUi {
         val slotRow = LinearLayout(activity).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            layoutParams = LinearLayout.LayoutParams(-1, dp(activity, 52)).apply { bottomMargin = dp(activity, 8) }
+            layoutParams = LinearLayout.LayoutParams(-1, dp(activity, 56)).apply { bottomMargin = dp(activity, 8) }
+            setPadding(dp(activity, 6), dp(activity, 4), dp(activity, 6), dp(activity, 4))
+            setBackgroundResource(R.drawable.bg_item)
         }
-        val spinner = Spinner(activity).apply { layoutParams = LinearLayout.LayoutParams(0, -1, 1f) }
+        val spinner = Spinner(activity).apply {
+            layoutParams = LinearLayout.LayoutParams(0, -1, 1f)
+            setBackgroundResource(R.drawable.bg_spinner)
+            setPopupBackgroundResource(R.drawable.bg_spinner_popup)
+        }
         val favoriteButton = activity.findViewById<ImageButton>(R.id.btnFavorite)
-        favoriteButton?.imageTintList = ColorStateList.valueOf(Color.GRAY)
+        favoriteButton?.imageTintList = ColorStateList.valueOf(0xFF858585.toInt())
         val delete = ImageButton(activity).apply {
             layoutParams = LinearLayout.LayoutParams(dp(activity, 48), dp(activity, 48))
             setImageResource(R.drawable.ic_delete_24)
             contentDescription = "Удалить сохранение"
-            background = selectableBackground(activity)
+            setBackgroundResource(R.drawable.bg_icon_button)
+            imageTintList = ColorStateList.valueOf(Color.WHITE)
             setPadding(dp(activity, 12), dp(activity, 12), dp(activity, 12), dp(activity, 12))
         }
         slotRow.addView(spinner)
@@ -71,7 +78,7 @@ object SavedSlotsUi {
             val isFavorite = validSlot && (favoriteMask and (1 shl selectedSlot)) != 0
             favoriteButton?.apply {
                 isEnabled = validSlot
-                imageTintList = ColorStateList.valueOf(if (isFavorite) Color.YELLOW else Color.GRAY)
+                imageTintList = ColorStateList.valueOf(if (isFavorite) Color.WHITE else 0xFF858585.toInt())
             }
         }
 
@@ -187,7 +194,13 @@ object SavedSlotsUi {
 
         val save = Button(activity).apply {
             text = "Сохранить"
-            layoutParams = LinearLayout.LayoutParams(-1, dp(activity, 48)).apply { topMargin = dp(activity, 8) }
+            layoutParams = LinearLayout.LayoutParams(-1, dp(activity, 50)).apply { topMargin = dp(activity, 8) }
+            setBackgroundResource(R.drawable.bg_button_primary)
+            setTextColor(Color.BLACK)
+            textSize = 15f
+            isAllCaps = false
+            typeface = android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.NORMAL)
+            elevation = dp(activity, 2).toFloat()
             setOnClickListener {
                 if (effectMode !in setOf(2, 3, 4, 5, 6, 7, 8, 9)) {
                     Toast.makeText(activity, "Для этого эффекта сохранение пока не реализовано", Toast.LENGTH_SHORT).show()

@@ -72,6 +72,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnBrightnessMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -79,9 +83,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -95,6 +97,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnBrightnessPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -102,9 +108,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -134,6 +138,10 @@
             </LinearLayout>
 
             <com.google.android.material.slider.RangeSlider
+                app:thumbColor="@color/ui_white"
+                app:trackColorActive="@color/ui_white"
+                app:trackColorInactive="@color/ui_outline"
+                app:haloColor="@color/ui_ripple"
                 android:id="@+id/sliderBrightness"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -156,6 +164,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSaturationMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -163,9 +175,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -179,6 +189,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSaturationPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -186,9 +200,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -218,6 +230,10 @@
             </LinearLayout>
 
             <com.google.android.material.slider.RangeSlider
+                app:thumbColor="@color/ui_white"
+                app:trackColorActive="@color/ui_white"
+                app:trackColorInactive="@color/ui_outline"
+                app:haloColor="@color/ui_ripple"
                 android:id="@+id/sliderSaturation"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -240,6 +256,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSpeedMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -247,9 +267,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -263,6 +281,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSpeedPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -270,9 +292,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -323,6 +343,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnColorChangeMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -330,9 +354,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -346,6 +368,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnColorChangePlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -353,9 +379,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -406,6 +430,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnColorOffMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -413,9 +441,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -429,6 +455,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnColorOffPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -436,9 +466,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -489,6 +517,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSmoothFadeMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -496,9 +528,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -512,6 +542,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSmoothFadePlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -519,9 +553,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 
@@ -573,6 +605,10 @@
                 android:orientation="horizontal">
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSpeed2Minus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -580,9 +616,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Уменьшить значение" />
 
                 <TextView
@@ -596,6 +630,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSpeed2Plus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="44dp"
@@ -603,9 +641,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textSize="22sp"
+                    android:text=""
                     android:contentDescription="Увеличить значение" />
             </LinearLayout>
 

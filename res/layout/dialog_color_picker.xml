@@ -52,6 +52,10 @@
                     android:textSize="13sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnHueMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -60,8 +64,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textSize="21sp" />
+                    android:text="" />
 
                 <TextView
                     android:id="@+id/txtHueValue"
@@ -73,6 +76,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnHuePlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -81,8 +88,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textSize="21sp" />
+                    android:text="" />
             </LinearLayout>
 
             <LinearLayout
@@ -100,6 +106,10 @@
                     android:textSize="13sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSaturationMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -108,8 +118,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textSize="21sp" />
+                    android:text="" />
 
                 <TextView
                     android:id="@+id/txtSaturationValue"
@@ -121,6 +130,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnSaturationPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -129,8 +142,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textSize="21sp" />
+                    android:text="" />
             </LinearLayout>
 
             <LinearLayout
@@ -148,6 +160,10 @@
                     android:textSize="13sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnBrightnessMinus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -156,8 +172,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="−"
-                    android:textSize="21sp" />
+                    android:text="" />
 
                 <TextView
                     android:id="@+id/txtBrightnessValue"
@@ -169,6 +184,10 @@
                     android:textSize="14sp" />
 
                 <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                     android:id="@+id/btnBrightnessPlus"
                     style="?android:attr/borderlessButtonStyle"
                     android:layout_width="28dp"
@@ -177,8 +196,7 @@
                     android:minWidth="0dp"
                     android:minHeight="0dp"
                     android:padding="0dp"
-                    android:text="+"
-                    android:textSize="21sp" />
+                    android:text="" />
             </LinearLayout>
         </LinearLayout>
 
