@@ -511,7 +511,13 @@ class EffectsActivity : AppCompatActivity() {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            setPadding(0, dp(2), 0, dp(2))
+            setPadding(dp(4), dp(2), dp(4), dp(2))
+            background = GradientDrawable().apply {
+                shape = GradientDrawable.RECTANGLE
+                setColor(0xFF151515.toInt())
+                cornerRadius = dp(12).toFloat()
+                setStroke(dp(1), 0xFF3D3D3D.toInt())
+            }
         }
         val checkbox = CheckBox(this).apply {
             buttonTintList = android.content.res.ColorStateList.valueOf(
@@ -564,8 +570,10 @@ class EffectsActivity : AppCompatActivity() {
         row.addView(rightCell, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         favoritesTableContainer.addView(row, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT
-        ))
-        val divider = View(this).apply { setBackgroundColor(0x44888888) }
+        ).apply {
+            bottomMargin = dp(6)
+        })
+        val divider = View(this).apply { setBackgroundColor(0xFF242424.toInt()) }
         favoritesTableContainer.addView(divider, LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT, dp(1)
         ))
@@ -602,7 +610,7 @@ class EffectsActivity : AppCompatActivity() {
                 }
             }, start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
-                text.setSpan(BackgroundColorSpan(Color.YELLOW), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                text.setSpan(BackgroundColorSpan(Color.WHITE), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
                 text.setSpan(ForegroundColorSpan(Color.BLACK), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }
         }
