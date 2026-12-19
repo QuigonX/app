@@ -62,7 +62,6 @@
         android:drawablePadding="10dp"
         android:minHeight="52dp"
         android:textColor="@color/mono_white"
-        android:id="@+id/btnClearSaves"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"

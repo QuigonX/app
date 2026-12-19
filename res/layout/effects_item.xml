@@ -57,7 +57,7 @@
         android:id="@+id/btnOpenEffect"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/bg_icon_button"
         android:contentDescription="Открыть настройки эффекта"
         android:padding="12dp"
         android:src="@drawable/ic_arrow_forward_24"
