@@ -640,9 +640,9 @@ class EffectsActivity : AppCompatActivity() {
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
                 text.setSpan(
                     RoundedSlotHighlight(
-                        Color.parseColor("#42F0E3"),
-                        Color.parseColor("#071522"),
-                        Color.parseColor("#946BFF"),
+                        Color.parseColor("#FFFF784F"),
+                        Color.parseColor("#FF1A120D"),
+                        Color.parseColor("#FFFFC266"),
                         dp(1).toFloat(),
                         dp(5).toFloat(),
                         dp(2).toFloat(),

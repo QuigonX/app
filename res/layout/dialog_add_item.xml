@@ -6,19 +6,19 @@
     android:paddingStart="24dp"
     android:paddingTop="8dp"
     android:paddingEnd="24dp"
-    android:paddingBottom="4dp">
+    android:paddingBottom="8dp">
 
     <EditText
         android:id="@+id/inputName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Название"
-        android:textColor="@color/mono_white"
-        android:textColorHint="@color/mono_muted"
         android:backgroundTint="@color/neon_cyan"
+        android:hint="Название"
         android:inputType="textCapSentences"
         android:maxLines="1"
-        android:singleLine="true" />
+        android:singleLine="true"
+        android:textColor="@color/mono_white"
+        android:textColorHint="@color/mono_muted" />
 
     <RadioGroup
         android:id="@+id/radioGroupType"
@@ -31,16 +31,17 @@
             android:id="@+id/radioMatrix"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:buttonTint="@color/neon_orange"
             android:checked="true"
-            android:text="Матрица" />
+            android:text="Матрица"
+            android:textColor="@color/mono_white" />
 
         <RadioButton
             android:id="@+id/radioRibbon"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:buttonTint="@color/neon_cyan"
-            android:textColor="@color/mono_white"
-            android:text="Лента" />
+            android:buttonTint="@color/neon_orange"
+            android:text="Лента"
+            android:textColor="@color/mono_white" />
     </RadioGroup>
-
 </LinearLayout>

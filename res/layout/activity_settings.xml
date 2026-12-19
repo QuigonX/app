@@ -1,44 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/rootLayout"
-    android:background="@drawable/bg_app_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/bg_app_background"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/txtSettingsEyebrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-condensed"
+        android:letterSpacing="0.16"
+        android:text="HARDWARE  /  CONNECTION"
+        android:textColor="@color/neon_orange"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtSettingsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Подключение"
+        android:textColor="@color/mono_white"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="12dp"
+        android:text="Выбери контроллер и настрой параметры ленты"
+        android:textColor="@color/mono_muted"
+        android:textSize="13sp" />
 
     <ListView
         android:id="@+id/listDevices"
-        android:background="@android:color/transparent"
-        android:divider="@android:color/transparent"
-        android:dividerHeight="7dp"
-        android:paddingBottom="8dp"
-        android:clipToPadding="false"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:clipToPadding="false"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:paddingBottom="8dp" />
 
     <TextView
         android:id="@+id/tvNumLedsLabel"
-        android:textColor="@color/mono_white"
-        android:fontFamily="sans-serif-medium"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-medium"
         android:text="Количество светодиодов"
+        android:textColor="@color/mono_white"
         android:textSize="16sp" />
 
     <EditText
         android:id="@+id/etNumLeds"
-        android:backgroundTint="@color/neon_cyan"
-        android:textColor="@color/mono_white"
-        android:textColorHint="@color/mono_muted"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_spinner"
         android:hint="Количество"
         android:inputType="number"
         android:maxLength="4"
-        android:singleLine="true" />
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:singleLine="true"
+        android:textColor="@color/mono_white"
+        android:textColorHint="@color/mono_muted" />
 
     <LinearLayout
         android:id="@+id/numLedsActions"
@@ -66,16 +100,15 @@
 
     <Button
         android:id="@+id/btnClearSaves"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="12dp"
         android:background="@drawable/bg_button_secondary"
         android:drawableStart="@drawable/ic_delete_24"
-        android:drawableTint="@color/neon_pink"
         android:drawablePadding="10dp"
+        android:drawableTint="@color/neon_pink"
         android:minHeight="52dp"
-        android:textColor="@color/mono_white"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
         android:text="Удалить все сохранения"
-        android:textAllCaps="false" />
-
+        android:textAllCaps="false"
+        android:textColor="@color/mono_white" />
 </LinearLayout>
