@@ -3,7 +3,7 @@
     <style name="Base.Theme.Led_app" parent="Theme.Material3.Dark.NoActionBar">
         <item name="colorPrimary">@color/led_accent</item><item name="colorOnPrimary">@color/led_bg</item>
         <item name="colorSecondary">@color/led_accent_dark</item><item name="colorOnSecondary">@color/white</item>
-        <item name="colorBackground">@color/led_bg</item><item name="colorOnBackground">@color/led_text</item>
+        <item name="android:colorBackground">@color/led_bg</item><item name="colorOnBackground">@color/led_text</item>
         <item name="colorSurface">@color/led_surface</item><item name="colorOnSurface">@color/led_text</item>
         <item name="colorSurfaceVariant">@color/led_panel</item><item name="colorOutline">@color/led_outline</item>
         <item name="colorControlActivated">@color/led_accent</item>
