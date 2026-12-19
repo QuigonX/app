@@ -2,6 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/effect2Scroll"
+    android:background="@drawable/bg_app_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
@@ -24,11 +25,11 @@
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_gravity="start|center_vertical"
-                android:background="?attr/selectableItemBackgroundBorderless"
+                android:background="@drawable/bg_icon_button"
                 android:contentDescription="Назад"
                 android:padding="12dp"
                 android:src="@drawable/ic_arrow_back_24"
-                app:tint="?attr/colorControlNormal" />
+                app:tint="@color/neon_cyan" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -36,20 +37,29 @@
                 android:layout_gravity="center"
                 android:text="Шум"
                 android:textColor="?attr/colorOnSurface"
-                android:textSize="20sp"
-                android:textStyle="bold" />
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-condensed"
+                android:letterSpacing="0.04" />
 
             <ImageButton
             android:id="@+id/btnFavorite"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_gravity="end|center_vertical"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Избранное"
             android:padding="12dp"
-            android:src="@drawable/ic_star_24"
+            android:src="@drawable/ic_star_sparkle_24"
             app:tint="@color/favorite_star_tint" />
         </FrameLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_led_spectrum" />
 
         <LinearLayout
             android:layout_width="match_parent"

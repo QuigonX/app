@@ -1,16 +1,15 @@
 package com.example.led_app
 
 import android.content.Context
-import android.graphics.Color
-import android.text.SpannableString
-import android.text.Spanned
-import android.text.style.ForegroundColorSpan
+import android.graphics.drawable.Drawable
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ArrayAdapter
 import android.widget.TextView
+import androidx.core.content.ContextCompat
+import androidx.core.graphics.drawable.DrawableCompat
 
-/** Spinner adapter that colors the leading favorite marker yellow. */
+/** Spinner adapter with an icon for favorites and a dedicated add action marker. */
 class FavoriteSlotAdapter(context: Context) : ArrayAdapter<String>(
     context,
     R.layout.spinner_saved_slot_item,
@@ -22,23 +21,46 @@ class FavoriteSlotAdapter(context: Context) : ArrayAdapter<String>(
     }
 
     override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
-        return colorFavoriteMarker(super.getView(position, convertView, parent), position)
+        return styleSlotView(super.getView(position, convertView, parent), position)
     }
 
     override fun getDropDownView(position: Int, convertView: View?, parent: ViewGroup): View {
-        return colorFavoriteMarker(super.getDropDownView(position, convertView, parent), position)
+        return styleSlotView(super.getDropDownView(position, convertView, parent), position)
     }
 
-    private fun colorFavoriteMarker(view: View, position: Int): View {
-        val textView = view.findViewById<TextView>(android.R.id.text1) ?: (view as? TextView)
+    private fun styleSlotView(view: View, position: Int): View {
+        val textView = view.findViewById<TextView>(android.R.id.text1) ?: (view as? TextView) ?: return view
         val value = getItem(position).orEmpty()
-        if (value.startsWith("* ")) {
-            textView?.text = SpannableString(value).apply {
-                setSpan(ForegroundColorSpan(Color.YELLOW), 0, 1, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+
+        val marker: Drawable?
+        val label: String
+        when {
+            value.startsWith("* ") -> {
+                marker = tintedDrawable(R.drawable.ic_star_sparkle_24, R.color.favorite_yellow)
+                label = value.removePrefix("* ")
             }
-        } else {
-            textView?.text = value
+            value == "Добавить +" -> {
+                marker = tintedDrawable(R.drawable.ic_add_24, R.color.neon_cyan)
+                label = "Добавить"
+            }
+            else -> {
+                marker = null
+                label = value
+            }
         }
+
+        textView.text = label
+        textView.setTextColor(ContextCompat.getColor(context, R.color.mono_white))
+        textView.setCompoundDrawablesRelativeWithIntrinsicBounds(marker, null, null, null)
+        textView.compoundDrawablePadding = if (marker == null) 0 else dp(9)
         return view
     }
+
+    private fun tintedDrawable(resource: Int, color: Int): Drawable? {
+        val drawable = ContextCompat.getDrawable(context, resource)?.mutate() ?: return null
+        DrawableCompat.setTint(drawable, ContextCompat.getColor(context, color))
+        return drawable
+    }
+
+    private fun dp(value: Int): Int = (value * context.resources.displayMetrics.density).toInt()
 }

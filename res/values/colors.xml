@@ -2,4 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Analog light-console palette. Legacy names are retained for existing layouts. -->
+    <color name="mono_black">#FF120F0D</color>
+    <color name="mono_background">#FF171410</color>
+    <color name="mono_surface">#FF25201B</color>
+    <color name="mono_surface_high">#FF30271F</color>
+    <color name="mono_white">#FFF5EBDD</color>
+    <color name="mono_muted">#FFB6A694</color>
+    <color name="mono_border">#FF554637</color>
+
+    <color name="neon_ink">#FF1A120D</color>
+    <color name="neon_cyan">#FFFF784F</color>
+    <color name="neon_blue">#FF5C9AA6</color>
+    <color name="neon_purple">#FFFFC266</color>
+    <color name="neon_pink">#FFDF6678</color>
+    <color name="neon_lime">#FFB2C77A</color>
+    <color name="neon_orange">#FFFFB84A</color>
+    <color name="favorite_yellow">#FFFFD17A</color>
 </resources>

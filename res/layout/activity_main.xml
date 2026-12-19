@@ -5,59 +5,124 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/bg_app_background"
     tools:context=".MainActivity">
 
+    <TextView
+        android:id="@+id/mainEyebrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="22dp"
+        android:fontFamily="sans-serif-condensed"
+        android:letterSpacing="0.18"
+        android:text="L U M E N   /   S T U D I O"
+        android:textColor="@color/neon_orange"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/mainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="3dp"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Мои световые сцены"
+        android:textColor="@color/mono_white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/mainEyebrow" />
+
+    <TextView
+        android:id="@+id/mainSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="2dp"
+        android:fontFamily="sans-serif"
+        android:letterSpacing="0.04"
+        android:text="ЛЕНТЫ  •  МАТРИЦЫ  •  ЦВЕТ"
+        android:textColor="@color/mono_muted"
+        android:textSize="11sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/mainTitle" />
+
+    <ImageButton
+        android:id="@+id/btnAdd"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_add_button"
+        android:contentDescription="Добавить элемент"
+        android:elevation="4dp"
+        android:padding="16dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_add_24"
+        app:tint="@color/neon_ink"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/mainTitle"
+        app:layout_constraintBottom_toBottomOf="@id/mainTitle" />
+
+    <View
+        android:id="@+id/ledAccentLine"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="22dp"
+        android:background="@drawable/bg_led_spectrum"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/mainSubtitle" />
 
     <ScrollView
         android:id="@+id/itemsScroll"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:fillViewport="true"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="18dp"
         android:clipToPadding="false"
-        app:layout_constraintTop_toTopOf="parent"
+        android:fillViewport="true"
+        android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="72dp"
-        android:layout_marginBottom="72dp"
-        android:visibility="gone">
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ledAccentLine">
 
         <LinearLayout
             android:id="@+id/itemsContainer"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
             android:gravity="center"
-            android:padding="12dp" />
+            android:orientation="vertical"
+            android:padding="16dp" />
     </ScrollView>
 
     <TextView
         android:id="@+id/txtEmpty"
         android:layout_width="0dp"
         android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/bg_empty_state"
+        android:fontFamily="sans-serif"
         android:gravity="center"
-        android:padding="24dp"
-        android:text="Нажмите +, чтобы добавить элемент"
-        android:textSize="16sp"
-        app:layout_constraintTop_toTopOf="parent"
+        android:lineSpacingExtra="5dp"
+        android:padding="28dp"
+        android:text="Пока здесь тихо
+
+Нажми «+», чтобы добавить первую ленту или матрицу"
+        android:textColor="@color/mono_white"
+        android:textSize="17sp"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-
-    <TextView
-        android:id="@+id/btnAdd"
-        android:layout_width="56dp"
-        android:layout_height="56dp"
-        android:background="@drawable/bg_add_button"
-        android:contentDescription="Добавить элемент"
-        android:elevation="4dp"
-        android:gravity="center"
-        android:text="+"
-        android:textColor="@android:color/white"
-        android:textSize="32sp"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_margin="16dp" />
-
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ledAccentLine" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
