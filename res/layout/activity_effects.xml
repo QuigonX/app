@@ -7,7 +7,8 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="16dp"
-    tools:context=".EffectsActivity">
+    tools:context=".EffectsActivity"
+    android:background="@drawable/bg_screen">
 
     <TextView
         android:id="@+id/txtConnectionStatus"
@@ -40,11 +41,11 @@
             android:layout_width="52dp"
             android:layout_height="52dp"
             android:layout_gravity="center_horizontal"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_secondary_button"
             android:contentDescription="Выключить эффект"
             android:padding="12dp"
             android:src="@drawable/ic_power_24"
-            app:tint="?attr/colorControlNormal" />
+            app:tint="@color/led_accent" />
 
             <CheckBox
                 android:id="@+id/checkMaxBright"

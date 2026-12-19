@@ -5,7 +5,8 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
+    android:background="@drawable/bg_screen">
 
 
     <ScrollView
@@ -38,6 +39,7 @@
         android:gravity="center"
         android:padding="24dp"
         android:text="Нажмите +, чтобы добавить элемент"
+        android:textColor="@color/led_muted"
         android:textSize="16sp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -50,9 +52,9 @@
         android:layout_height="56dp"
         android:background="@drawable/bg_add_button"
         android:contentDescription="Добавить элемент"
-        android:elevation="4dp"
+        android:elevation="8dp"
         android:gravity="center"
-        android:text="+"
+        android:text=""
         android:textColor="@android:color/white"
         android:textSize="32sp"
         app:layout_constraintTop_toTopOf="parent"
