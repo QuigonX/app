@@ -64,7 +64,7 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginTop="6dp"
-        android:background="@drawable/bg_spinner"
+        android:background="@drawable/bg_input_field"
         android:hint="Количество"
         android:inputType="number"
         android:maxLength="4"
