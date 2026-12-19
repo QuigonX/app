@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="16dp" android:background="@drawable/bg_app_gradient">
 
     <ListView
         android:id="@+id/listDevices"
@@ -42,7 +42,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="ОК"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"  android:background="@drawable/bg_button_primary" android:textColor="@color/led_on_primary" />
 
         <Button
             android:id="@+id/btnNumLedsCancel"
@@ -50,7 +50,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="Отмена"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"  android:background="@drawable/bg_button_neutral" android:textColor="@color/led_text" />
     </LinearLayout>
 
     <Button
@@ -59,6 +59,6 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:text="Удалить все сохранения"
-        android:textAllCaps="false" />
+        android:textAllCaps="false"  android:background="@drawable/bg_button_danger" android:textColor="#FFFFFFFF" />
 
 </LinearLayout>

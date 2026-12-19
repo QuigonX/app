@@ -571,7 +571,7 @@ class EffectsActivity : AppCompatActivity() {
                 fm.descent = metrics.descent + 3
                 fm.bottom = metrics.bottom + 3
             }
-            return (paint.measureText(text, start, end) + horizontalPadding * 2f).toInt()
+            return (paint.measureText(text.subSequence(start, end).toString()) + horizontalPadding * 2f).toInt()
         }
 
         override fun draw(
@@ -585,7 +585,7 @@ class EffectsActivity : AppCompatActivity() {
             bottom: Int,
             paint: Paint
         ) {
-            val width = paint.measureText(text, start, end) + horizontalPadding * 2f
+            val width = paint.measureText(text.subSequence(start, end).toString()) + horizontalPadding * 2f
             val metrics = paint.fontMetrics
             val rect = RectF(x, y + metrics.ascent - 3f, x + width, y + metrics.descent + 3f)
             canvas.drawRoundRect(rect, 10f, 10f, fill)
