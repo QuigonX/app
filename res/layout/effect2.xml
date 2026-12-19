@@ -58,6 +58,7 @@
             android:orientation="horizontal">
 
             <Button
+                style="@style/Widget.LedApp.Button"
                 android:id="@+id/btnAddColor"
                 android:layout_width="0dp"
                 android:layout_height="58dp"
@@ -68,6 +69,7 @@
                 android:textSize="15sp" />
 
             <Button
+                style="@style/Widget.LedApp.Button"
                 android:id="@+id/btnDeleteColor"
                 android:layout_width="0dp"
                 android:layout_height="58dp"
@@ -79,6 +81,7 @@
         </LinearLayout>
 
         <Button
+                style="@style/Widget.LedApp.Button"
             android:id="@+id/btnEditColor"
             android:layout_width="match_parent"
             android:layout_height="54dp"
@@ -117,6 +120,10 @@
             android:orientation="horizontal">
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnBrightnessOneMinus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -124,9 +131,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="−"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Уменьшить яркость" />
 
             <TextView
@@ -140,6 +145,10 @@
                 android:textSize="14sp" />
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnBrightnessOnePlus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -147,9 +156,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="+"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Увеличить яркость" />
         </LinearLayout>
 
@@ -202,6 +209,10 @@
             android:orientation="horizontal">
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnNoiseSpeedMinus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -209,9 +220,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="−"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Уменьшить скорость" />
 
             <TextView
@@ -225,6 +234,10 @@
                 android:textSize="14sp" />
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnNoiseSpeedPlus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -232,9 +245,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="+"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Увеличить скорость" />
         </LinearLayout>
 
@@ -287,6 +298,10 @@
             android:orientation="horizontal">
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_remove_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnNoiseScaleMinus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -294,9 +309,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="−"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Уменьшить масштаб" />
 
             <TextView
@@ -310,6 +323,10 @@
                 android:textSize="14sp" />
 
             <Button
+                android:background="@drawable/bg_step_button"
+                android:drawableStart="@drawable/ic_add_24"
+                android:drawableTint="@color/ui_white"
+                android:gravity="center"
                 android:id="@+id/btnNoiseScalePlus"
                 style="?android:attr/borderlessButtonStyle"
                 android:layout_width="44dp"
@@ -317,9 +334,7 @@
                 android:minWidth="0dp"
                 android:minHeight="0dp"
                 android:padding="0dp"
-                android:text="+"
-                android:textColor="?attr/colorOnSurface"
-                android:textSize="22sp"
+                android:text=""
                 android:contentDescription="Увеличить масштаб" />
         </LinearLayout>
 

@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="ui_black">#FF080808</color>
+    <color name="ui_surface">#FF111111</color>
+    <color name="ui_surface_variant">#FF202020</color>
+    <color name="ui_surface_elevated">#FF181818</color>
+    <color name="ui_white">#FFF7F7F7</color>
+    <color name="ui_text">#FFF4F4F4</color>
+    <color name="ui_text_muted">#FFB8B8B8</color>
+    <color name="ui_outline">#FF505050</color>
+    <color name="ui_track_secondary">#FF858585</color>
+    <color name="ui_ripple">#33FFFFFF</color>
+    <color name="ui_ripple_dark">#33000000</color>
 </resources>

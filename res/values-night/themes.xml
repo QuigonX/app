@@ -1,7 +1,33 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Led_app" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Led_app" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ui_white</item>
+        <item name="colorOnPrimary">@color/ui_black</item>
+        <item name="colorPrimaryContainer">@color/ui_surface_variant</item>
+        <item name="colorOnPrimaryContainer">@color/ui_text</item>
+        <item name="colorSecondary">@color/ui_text_muted</item>
+        <item name="colorOnSecondary">@color/ui_black</item>
+        <item name="colorSecondaryContainer">@color/ui_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/ui_text</item>
+        <item name="colorSurface">@color/ui_surface</item>
+        <item name="colorOnSurface">@color/ui_text</item>
+        <item name="colorSurfaceVariant">@color/ui_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/ui_text_muted</item>
+        <item name="colorOutline">@color/ui_outline</item>
+        <item name="android:colorAccent">@color/ui_white</item>
+        <item name="android:colorControlActivated">@color/ui_white</item>
+        <item name="android:colorControlNormal">@color/ui_text_muted</item>
+        <item name="android:textColorPrimary">@color/ui_text</item>
+        <item name="android:textColorSecondary">@color/ui_text_muted</item>
+        <item name="android:windowBackground">@color/ui_black</item>
+        <item name="android:statusBarColor">@color/ui_black</item>
+        <item name="android:navigationBarColor">@color/ui_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:buttonStyle">@style/Widget.LedApp.Button</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.LedApp.StepButton</item>
+        <item name="android:seekBarStyle">@style/Widget.LedApp.SeekBar</item>
+        <item name="android:spinnerStyle">@style/Widget.LedApp.Spinner</item>
     </style>
+    <style name="Theme.Led_app" parent="Base.Theme.Led_app" />
 </resources>
