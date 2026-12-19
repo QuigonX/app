@@ -6,7 +6,7 @@
         <item name="colorSecondary">@color/led_mint</item>
         <item name="colorOnSecondary">@color/led_on_primary</item>
         <item name="colorTertiary">@color/led_yellow</item>
-        <item name="colorBackground">@color/led_bg</item>
+        <item name="android:colorBackground">@color/led_bg</item>
         <item name="colorOnBackground">@color/led_text</item>
         <item name="colorSurface">@color/led_surface</item>
         <item name="colorOnSurface">@color/led_text</item>
