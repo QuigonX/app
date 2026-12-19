@@ -36,11 +36,11 @@
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_gravity="end|center_vertical"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Избранное"
             android:padding="12dp"
             android:src="@drawable/ic_star_24"
-            app:tint="@color/favorite_star_tint" />
+            app:tint="@color/favorite_star_tint"  android:elevation="3dp" />
     </FrameLayout>
 
     <ScrollView
@@ -78,12 +78,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="−"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Уменьшить значение" />
+                    android:contentDescription="Уменьшить значение"  android:background="@drawable/bg_stepper_button" />
 
                 <TextView
                     android:id="@+id/txtSpeedValue"
@@ -101,12 +101,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="+"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Увеличить значение" />
+                    android:contentDescription="Увеличить значение"  android:background="@drawable/bg_stepper_button" />
             </LinearLayout>
 
             <LinearLayout
@@ -139,7 +139,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:max="1000"
-                android:progress="0" />
+                android:progress="0"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
             <TextView
                 android:layout_width="match_parent"
@@ -162,12 +162,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="−"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Уменьшить ширину пропуска" />
+                    android:contentDescription="Уменьшить ширину пропуска"  android:background="@drawable/bg_stepper_button" />
 
                 <TextView
                     android:id="@+id/txtStepCountValue"
@@ -185,12 +185,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="+"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Увеличить ширину пропуска" />
+                    android:contentDescription="Увеличить ширину пропуска"  android:background="@drawable/bg_stepper_button" />
             </LinearLayout>
 
             <LinearLayout
@@ -223,7 +223,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:max="1000"
-                android:progress="0" />
+                android:progress="0"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
             <TextView
                 android:layout_width="match_parent"
@@ -246,12 +246,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="−"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Уменьшить ширину цвета" />
+                    android:contentDescription="Уменьшить ширину цвета"  android:background="@drawable/bg_stepper_button" />
 
                 <TextView
                     android:id="@+id/txtStepColorCountValue"
@@ -269,12 +269,12 @@
                     android:layout_width="44dp"
                     android:layout_height="40dp"
                     android:minWidth="0dp"
-                    android:minHeight="0dp"
+                    android:minHeight="44dp"
                     android:padding="0dp"
                     android:text="+"
-                    android:textColor="?attr/colorOnSurface"
+                    android:textColor="@color/led_mint"
                     android:textSize="22sp"
-                    android:contentDescription="Увеличить ширину цвета" />
+                    android:contentDescription="Увеличить ширину цвета"  android:background="@drawable/bg_stepper_button" />
             </LinearLayout>
 
             <LinearLayout
@@ -308,7 +308,7 @@
                 android:layout_height="wrap_content"
                 android:min="1"
                 android:max="1000"
-                android:progress="1" />
+                android:progress="1"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
             <CheckBox
                 android:id="@+id/checkReverseStep"
@@ -395,7 +395,7 @@
             <Spinner
                 android:id="@+id/spinnerStepSavedSlots"
                 android:layout_width="match_parent"
-                android:layout_height="48dp" />
+                android:layout_height="48dp"  android:background="@drawable/bg_spinner"  android:popupBackground="@drawable/bg_spinner_popup" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

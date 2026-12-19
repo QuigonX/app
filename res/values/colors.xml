@@ -2,4 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="led_bg">#090B14</color>
+    <color name="led_surface">#15192B</color>
+    <color name="led_surface_raised">#202640</color>
+    <color name="led_violet">#9278FF</color>
+    <color name="led_violet_deep">#6852D8</color>
+    <color name="led_mint">#55E7CE</color>
+    <color name="led_yellow">#FFD76A</color>
+    <color name="led_text">#F4F3FF</color>
+    <color name="led_text_muted">#AAB0CB</color>
+    <color name="led_outline">#394260</color>
+    <color name="led_danger">#FF6685</color>
+    <color name="led_on_primary">#0C1020</color>
 </resources>

@@ -11,14 +11,14 @@
         android:id="@+id/spinnerSavedSlots"
         android:layout_width="0dp"
         android:layout_height="match_parent"
-        android:layout_weight="1" />
+        android:layout_weight="1"  android:background="@drawable/bg_spinner"  android:popupBackground="@drawable/bg_spinner_popup" />
 
     <ImageButton
         android:id="@+id/btnDeleteSavedSlot"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/bg_icon_button"
         android:contentDescription="Удалить сохранение"
         android:padding="12dp"
-        android:src="@drawable/ic_delete_24" />
+        android:src="@drawable/ic_delete_24"  android:tint="@color/led_danger" />
 </LinearLayout>

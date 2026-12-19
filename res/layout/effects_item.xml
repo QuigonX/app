@@ -3,12 +3,12 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="2dp"
-    android:background="?attr/selectableItemBackground"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_effect_row"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingStart="4dp"
-    android:paddingEnd="4dp">
+    android:paddingStart="10dp"
+    android:paddingEnd="8dp">
 
     <RadioButton
         android:id="@+id/radioEffect"
@@ -26,7 +26,7 @@
         android:layout_width="44dp"
         android:layout_height="44dp"
         android:layout_marginEnd="4dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/bg_icon_button"
         android:contentDescription="Настроить время смены избранного эффекта"
         android:padding="10dp"
         android:src="@drawable/ic_clock_24"
@@ -49,13 +49,13 @@
         android:layout_width="96dp"
         android:layout_height="48dp"
         android:layout_marginEnd="4dp"
-        android:visibility="gone" />
+        android:visibility="gone"  android:background="@drawable/bg_spinner"  android:popupBackground="@drawable/bg_spinner_popup" />
 
     <ImageButton
         android:id="@+id/btnOpenEffect"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
+        android:background="@drawable/bg_icon_button"
         android:contentDescription="Открыть настройки эффекта"
         android:padding="12dp"
         android:src="@drawable/ic_arrow_forward_24"

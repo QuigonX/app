@@ -5,14 +5,17 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.graphics.Color
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.RectF
+import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.TextPaint
 import android.text.method.LinkMovementMethod
-import android.text.style.BackgroundColorSpan
 import android.text.style.ClickableSpan
-import android.text.style.ForegroundColorSpan
+import android.text.style.ReplacementSpan
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -546,6 +549,54 @@ class EffectsActivity : AppCompatActivity() {
         renderFavoriteTable()
     }
 
+
+    /** Rounded warm highlight for the currently playing favorite slot. */
+    private class RoundedSlotHighlightSpan : ReplacementSpan() {
+        private val fill = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#FFE09A")
+        }
+        private val horizontalPadding = 9f
+
+        override fun getSize(
+            paint: Paint,
+            text: CharSequence,
+            start: Int,
+            end: Int,
+            fm: Paint.FontMetricsInt?
+        ): Int {
+            if (fm != null) {
+                val metrics = paint.fontMetricsInt
+                fm.top = metrics.top - 3
+                fm.ascent = metrics.ascent - 3
+                fm.descent = metrics.descent + 3
+                fm.bottom = metrics.bottom + 3
+            }
+            return (paint.measureText(text, start, end) + horizontalPadding * 2f).toInt()
+        }
+
+        override fun draw(
+            canvas: Canvas,
+            text: CharSequence,
+            start: Int,
+            end: Int,
+            x: Float,
+            top: Int,
+            y: Int,
+            bottom: Int,
+            paint: Paint
+        ) {
+            val width = paint.measureText(text, start, end) + horizontalPadding * 2f
+            val metrics = paint.fontMetrics
+            val rect = RectF(x, y + metrics.ascent - 3f, x + width, y + metrics.descent + 3f)
+            canvas.drawRoundRect(rect, 10f, 10f, fill)
+            val labelPaint = Paint(paint).apply {
+                color = Color.parseColor("#1B1A28")
+                typeface = Typeface.create(typeface, Typeface.BOLD)
+            }
+            canvas.drawText(text.subSequence(start, end).toString(), x + horizontalPadding, y, labelPaint)
+        }
+    }
+
     private fun favoriteSlotsText(effect: Int, slots: List<Int>): CharSequence {
         val text = SpannableStringBuilder()
         slots.forEachIndexed { index, slot ->
@@ -571,8 +622,7 @@ class EffectsActivity : AppCompatActivity() {
                 }
             }, start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
-                text.setSpan(BackgroundColorSpan(Color.YELLOW), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-                text.setSpan(ForegroundColorSpan(Color.BLACK), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                text.setSpan(RoundedSlotHighlightSpan(), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }
         }
         return text

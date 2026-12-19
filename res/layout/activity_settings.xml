@@ -10,7 +10,7 @@
         android:id="@+id/listDevices"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1"  android:divider="#343D5C"  android:dividerHeight="6dp"  android:paddingBottom="6dp"  android:clipToPadding="false" />
 
     <TextView
         android:id="@+id/tvNumLedsLabel"

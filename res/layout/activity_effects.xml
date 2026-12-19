@@ -37,12 +37,12 @@
 
         <ImageButton
             android:id="@+id/btnPowerOff"
-            android:layout_width="52dp"
-            android:layout_height="52dp"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
             android:layout_gravity="center_horizontal"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Выключить эффект"
-            android:padding="12dp"
+            android:padding="13dp"
             android:src="@drawable/ic_power_24"
             app:tint="?attr/colorControlNormal" />
 
@@ -77,9 +77,9 @@
                         android:minHeight="0dp"
                         android:padding="0dp"
                         android:text="−"
-                        android:textColor="?attr/colorOnSurface"
+                        android:textColor="@color/led_mint"
                         android:textSize="22sp"
-                        android:contentDescription="Уменьшить максимальную яркость" />
+                        android:contentDescription="Уменьшить максимальную яркость"  android:background="@drawable/bg_stepper_button" />
 
                     <TextView
                         android:id="@+id/txtMaxBrightValue"
@@ -100,9 +100,9 @@
                         android:minHeight="0dp"
                         android:padding="0dp"
                         android:text="+"
-                        android:textColor="?attr/colorOnSurface"
+                        android:textColor="@color/led_mint"
                         android:textSize="22sp"
-                        android:contentDescription="Увеличить максимальную яркость" />
+                        android:contentDescription="Увеличить максимальную яркость"  android:background="@drawable/bg_stepper_button" />
                 </LinearLayout>
 
                 <LinearLayout
@@ -135,7 +135,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:max="255"
-                    android:progress="255" />
+                    android:progress="255"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
             </LinearLayout>
 
             <LinearLayout
@@ -158,9 +158,9 @@
             android:layout_height="52dp"
             android:layout_gravity="start"
             android:layout_marginTop="8dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Настройки"
-            android:padding="12dp"
+            android:padding="13dp"
             android:src="@drawable/ic_settings_24"
             app:tint="?attr/colorControlNormal" />
         </LinearLayout>

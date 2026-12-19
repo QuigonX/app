@@ -44,11 +44,11 @@
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_gravity="end|center_vertical"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Избранное"
             android:padding="12dp"
             android:src="@drawable/ic_star_24"
-            app:tint="@color/favorite_star_tint" />
+            app:tint="@color/favorite_star_tint"  android:elevation="3dp" />
         </FrameLayout>
 
         <LinearLayout
@@ -65,7 +65,7 @@
                 android:layout_weight="1"
                 android:text="Добавить цвет"
                 android:textAllCaps="false"
-                android:textSize="15sp" />
+                android:textSize="15sp"  android:background="@drawable/bg_stepper_button"  android:textColor="@color/led_mint"  android:minHeight="44dp" />
 
             <Button
                 android:id="@+id/btnDeleteColor"
@@ -75,7 +75,7 @@
                 android:layout_weight="1"
                 android:text="Удалить цвет"
                 android:textAllCaps="false"
-                android:textSize="15sp" />
+                android:textSize="15sp"  android:background="@drawable/bg_stepper_button"  android:textColor="@color/led_mint"  android:minHeight="44dp" />
         </LinearLayout>
 
         <Button
@@ -88,7 +88,7 @@
             android:layout_marginTop="8dp"
             android:text="Изменить цвет"
             android:textAllCaps="false"
-            android:textSize="15sp" />
+            android:textSize="15sp"  android:background="@drawable/bg_stepper_button"  android:textColor="@color/led_mint"  android:minHeight="44dp" />
 
         <com.example.led_app.effects.GradientStopsView
             android:id="@+id/gradientStopsView"
@@ -122,12 +122,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="−"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Уменьшить яркость" />
+                android:contentDescription="Уменьшить яркость"  android:background="@drawable/bg_stepper_button" />
 
             <TextView
                 android:id="@+id/txtBrightnessOneValue"
@@ -145,12 +145,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="+"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Увеличить яркость" />
+                android:contentDescription="Увеличить яркость"  android:background="@drawable/bg_stepper_button" />
         </LinearLayout>
 
         <LinearLayout
@@ -183,7 +183,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:max="255"
-            android:progress="0" />
+            android:progress="0"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
         <!-- Скорость -->
         <TextView
@@ -207,12 +207,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="−"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Уменьшить скорость" />
+                android:contentDescription="Уменьшить скорость"  android:background="@drawable/bg_stepper_button" />
 
             <TextView
                 android:id="@+id/txtNoiseSpeedValue"
@@ -230,12 +230,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="+"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Увеличить скорость" />
+                android:contentDescription="Увеличить скорость"  android:background="@drawable/bg_stepper_button" />
         </LinearLayout>
 
         <LinearLayout
@@ -268,7 +268,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:max="50"
-            android:progress="0" />
+            android:progress="0"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
         <!-- Масштаб -->
         <TextView
@@ -292,12 +292,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="−"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Уменьшить масштаб" />
+                android:contentDescription="Уменьшить масштаб"  android:background="@drawable/bg_stepper_button" />
 
             <TextView
                 android:id="@+id/txtNoiseScaleValue"
@@ -315,12 +315,12 @@
                 android:layout_width="44dp"
                 android:layout_height="40dp"
                 android:minWidth="0dp"
-                android:minHeight="0dp"
+                android:minHeight="44dp"
                 android:padding="0dp"
                 android:text="+"
-                android:textColor="?attr/colorOnSurface"
+                android:textColor="@color/led_mint"
                 android:textSize="22sp"
-                android:contentDescription="Увеличить масштаб" />
+                android:contentDescription="Увеличить масштаб"  android:background="@drawable/bg_stepper_button" />
         </LinearLayout>
 
         <LinearLayout
@@ -353,7 +353,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:max="255"
-            android:progress="0" />
+            android:progress="0"  android:progressDrawable="@drawable/seekbar_track"  android:thumb="@drawable/seekbar_thumb"  android:splitTrack="false" />
 
     </LinearLayout>
 </ScrollView>

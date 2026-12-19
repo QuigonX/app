@@ -2,7 +2,9 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:background="@drawable/bg_surface_card"
+    android:padding="4dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -50,5 +52,5 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#44888888" />
+        android:background="#4A5275" />
 </LinearLayout>
