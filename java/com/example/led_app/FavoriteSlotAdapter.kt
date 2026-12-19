@@ -7,6 +7,7 @@ import android.text.Spanned
 import android.text.style.ForegroundColorSpan
 import android.view.View
 import android.view.ViewGroup
+import androidx.core.content.ContextCompat
 import android.widget.ArrayAdapter
 import android.widget.TextView
 
@@ -32,7 +33,16 @@ class FavoriteSlotAdapter(context: Context) : ArrayAdapter<String>(
     private fun colorFavoriteMarker(view: View, position: Int): View {
         val textView = view.findViewById<TextView>(android.R.id.text1) ?: (view as? TextView)
         val value = getItem(position).orEmpty()
-        if (value.startsWith("* ")) {
+        textView?.setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, null, null)
+        if (value.startsWith("Добавить")) {
+            textView?.apply {
+                text = "Добавить"
+                val addIcon = ContextCompat.getDrawable(context, R.drawable.ic_add_24)?.mutate()
+                addIcon?.setTint(Color.parseColor("#55E5F4"))
+                setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, addIcon, null)
+                compoundDrawablePadding = (8 * resources.displayMetrics.density).toInt()
+            }
+        } else if (value.startsWith("* ")) {
             textView?.text = SpannableString(value).apply {
                 setSpan(ForegroundColorSpan(Color.YELLOW), 0, 1, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }

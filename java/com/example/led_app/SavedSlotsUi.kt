@@ -1,6 +1,7 @@
 package com.example.led_app
 
 import android.app.Activity
+import android.graphics.Color
 import android.view.View
 import android.view.LayoutInflater
 import android.widget.AdapterView
@@ -56,6 +57,8 @@ object SavedSlotsUi {
             favoriteButton?.apply {
                 isEnabled = validSlot
                 isSelected = isFavorite
+                setColorFilter(if (isFavorite) Color.rgb(255, 211, 76) else Color.rgb(139, 158, 185))
+                alpha = if (validSlot) 1f else 0.48f
             }
         }
 
@@ -68,7 +71,7 @@ object SavedSlotsUi {
                 val prefix = if ((favoriteMask and (1 shl it)) != 0) "* " else ""
                 adapter.add("$prefix Сохранение $slot")
             }
-            adapter.add("Добавить +")
+            adapter.add("Добавить")
             adapter.notifyDataSetChanged()
             val selection = if (addingNewSlot) savedCount else selectedSlot.coerceIn(0, (savedCount - 1).coerceAtLeast(0))
             spinner.setSelection(selection, false)

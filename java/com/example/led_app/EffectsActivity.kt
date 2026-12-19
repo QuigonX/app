@@ -5,14 +5,16 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.graphics.Color
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.TextPaint
 import android.text.method.LinkMovementMethod
-import android.text.style.BackgroundColorSpan
 import android.text.style.ClickableSpan
-import android.text.style.ForegroundColorSpan
+import android.text.style.ReplacementSpan
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -546,6 +548,36 @@ class EffectsActivity : AppCompatActivity() {
         renderFavoriteTable()
     }
 
+    private inner class FavoriteNumberPillSpan : ReplacementSpan() {
+        private val density = resources.displayMetrics.density
+        private val horizontalPadding = 7f * density
+        private val backgroundPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#58E0F0")
+            style = Paint.Style.FILL
+        }
+
+        override fun getSize(paint: Paint, text: CharSequence, start: Int, end: Int, fm: Paint.FontMetricsInt?): Int {
+            val value = text.subSequence(start, end).toString()
+            return (paint.measureText(value) + horizontalPadding * 2f).toInt()
+        }
+
+        override fun draw(canvas: Canvas, text: CharSequence, start: Int, end: Int, x: Float, top: Int, y: Int, bottom: Int, paint: Paint) {
+            val value = text.subSequence(start, end).toString()
+            val textWidth = paint.measureText(value)
+            val verticalInset = 2f * density
+            canvas.drawRoundRect(
+                x, top + verticalInset, x + textWidth + horizontalPadding * 2f, bottom - verticalInset,
+                8f * density, 8f * density, backgroundPaint
+            )
+            val selectedTextPaint = Paint(paint).apply {
+                color = Color.parseColor("#071522")
+                typeface = Typeface.create(typeface, Typeface.BOLD)
+                style = Paint.Style.FILL
+            }
+            canvas.drawText(value, x + horizontalPadding, y.toFloat(), selectedTextPaint)
+        }
+    }
+
     private fun favoriteSlotsText(effect: Int, slots: List<Int>): CharSequence {
         val text = SpannableStringBuilder()
         slots.forEachIndexed { index, slot ->
@@ -571,8 +603,7 @@ class EffectsActivity : AppCompatActivity() {
                 }
             }, start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
-                text.setSpan(BackgroundColorSpan(Color.YELLOW), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-                text.setSpan(ForegroundColorSpan(Color.BLACK), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                text.setSpan(FavoriteNumberPillSpan(), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }
         }
         return text

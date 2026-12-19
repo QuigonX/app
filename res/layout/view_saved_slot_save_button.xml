@@ -5,4 +5,8 @@
     android:layout_height="48dp"
     android:layout_marginTop="8dp"
     android:text="Сохранить"
-    android:textAllCaps="false" />
+    android:textAllCaps="false"
+    android:background="@drawable/bg_primary_button"
+    android:textColor="@color/led_bg"
+    android:textStyle="bold"
+    android:elevation="3dp" />
