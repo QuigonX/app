@@ -9,12 +9,19 @@
 
     <ListView
         android:id="@+id/listDevices"
+        android:background="@android:color/transparent"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="7dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1" />
 
     <TextView
         android:id="@+id/tvNumLedsLabel"
+        android:textColor="@color/mono_white"
+        android:fontFamily="sans-serif-medium"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
@@ -23,6 +30,9 @@
 
     <EditText
         android:id="@+id/etNumLeds"
+        android:backgroundTint="@color/neon_cyan"
+        android:textColor="@color/mono_white"
+        android:textColorHint="@color/mono_muted"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Количество"
@@ -58,7 +68,7 @@
         android:id="@+id/btnClearSaves"
         android:background="@drawable/bg_button_secondary"
         android:drawableStart="@drawable/ic_delete_24"
-        android:drawableTint="@color/mono_white"
+        android:drawableTint="@color/neon_pink"
         android:drawablePadding="10dp"
         android:minHeight="52dp"
         android:textColor="@color/mono_white"

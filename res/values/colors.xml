@@ -2,12 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="mono_black">#FF080808</color>
-    <color name="mono_background">#FF0D0D0D</color>
-    <color name="mono_surface">#FF191919</color>
-    <color name="mono_surface_high">#FF222222</color>
-    <color name="mono_white">#FFF5F5F5</color>
-    <color name="mono_muted">#FF929292</color>
-    <color name="mono_border">#FF383838</color>
-    <color name="favorite_yellow">#FFFFD66E</color>
+
+    <!-- Aurora / RGB Studio palette -->
+    <color name="mono_black">#FF07101F</color>
+    <color name="mono_background">#FF080D1C</color>
+    <color name="mono_surface">#FF121C32</color>
+    <color name="mono_surface_high">#FF1C2944</color>
+    <color name="mono_white">#FFF2F6FF</color>
+    <color name="mono_muted">#FF91A2C0</color>
+    <color name="mono_border">#FF354767</color>
+
+    <color name="neon_ink">#FF071522</color>
+    <color name="neon_cyan">#FF42F0E3</color>
+    <color name="neon_blue">#FF54A8FF</color>
+    <color name="neon_purple">#FF946BFF</color>
+    <color name="neon_pink">#FFFF62B6</color>
+    <color name="neon_lime">#FFC7FF68</color>
+    <color name="neon_orange">#FFFFA45B</color>
+    <color name="favorite_yellow">#FFFFD166</color>
 </resources>

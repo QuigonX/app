@@ -3,8 +3,8 @@
     android:id="@+id/txtBleDevice"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="6dp"
-    android:minHeight="68dp"
+    android:layout_marginBottom="7dp"
+    android:minHeight="74dp"
     android:background="@drawable/bg_surface_card"
     android:gravity="center_vertical"
     android:paddingStart="18dp"
@@ -12,5 +12,6 @@
     android:paddingEnd="18dp"
     android:paddingBottom="12dp"
     android:fontFamily="sans-serif-medium"
+    android:lineSpacingExtra="2dp"
     android:textColor="?attr/colorOnSurface"
     android:textSize="14sp" />

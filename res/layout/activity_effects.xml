@@ -45,7 +45,7 @@
             android:contentDescription="Выключить эффект"
             android:padding="12dp"
             android:src="@drawable/ic_power_24"
-            app:tint="?attr/colorControlNormal" />
+            app:tint="@color/neon_cyan" />
 
             <CheckBox
                 android:id="@+id/checkMaxBright"

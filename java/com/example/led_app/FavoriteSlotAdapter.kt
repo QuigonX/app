@@ -40,7 +40,7 @@ class FavoriteSlotAdapter(context: Context) : ArrayAdapter<String>(
                 label = value.removePrefix("* ")
             }
             value == "Добавить +" -> {
-                marker = tintedDrawable(R.drawable.ic_add_24, R.color.mono_white)
+                marker = tintedDrawable(R.drawable.ic_add_24, R.color.neon_cyan)
                 label = "Добавить"
             }
             else -> {

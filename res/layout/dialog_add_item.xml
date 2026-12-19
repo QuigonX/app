@@ -13,6 +13,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Название"
+        android:textColor="@color/mono_white"
+        android:textColorHint="@color/mono_muted"
+        android:backgroundTint="@color/neon_cyan"
         android:inputType="textCapSentences"
         android:maxLines="1"
         android:singleLine="true" />
@@ -35,6 +38,8 @@
             android:id="@+id/radioRibbon"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:buttonTint="@color/neon_cyan"
+            android:textColor="@color/mono_white"
             android:text="Лента" />
     </RadioGroup>
 

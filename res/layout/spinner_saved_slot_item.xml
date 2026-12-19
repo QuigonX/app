@@ -4,10 +4,11 @@
     android:layout_width="match_parent"
     android:layout_height="48dp"
     android:gravity="center_vertical"
-    android:paddingStart="12dp"
+    android:paddingStart="14dp"
     android:paddingEnd="32dp"
     android:singleLine="true"
     android:ellipsize="end"
     android:textColor="@color/mono_white"
+    android:fontFamily="sans-serif-medium"
     android:textSize="14sp"
     android:fontFamily="sans-serif-medium" />

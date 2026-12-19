@@ -49,6 +49,8 @@ import com.example.led_app.effects.Effect9Activity
 private class RoundedSlotHighlight(
     private val backgroundColor: Int,
     private val textColor: Int,
+    private val borderColor: Int,
+    private val borderWidth: Float,
     private val horizontalPadding: Float,
     private val verticalPadding: Float,
     private val cornerRadius: Float
@@ -84,6 +86,7 @@ private class RoundedSlotHighlight(
     ) {
         val oldColor = paint.color
         val oldStyle = paint.style
+        val oldStrokeWidth = paint.strokeWidth
         val textWidth = paint.measureText(text, start, end)
         val metrics = paint.fontMetrics
         val rect = RectF(
@@ -95,10 +98,16 @@ private class RoundedSlotHighlight(
         paint.style = Paint.Style.FILL
         paint.color = backgroundColor
         canvas.drawRoundRect(rect, cornerRadius, cornerRadius, paint)
+        paint.style = Paint.Style.STROKE
+        paint.strokeWidth = borderWidth
+        paint.color = borderColor
+        canvas.drawRoundRect(rect, cornerRadius, cornerRadius, paint)
+        paint.style = Paint.Style.FILL
         paint.color = textColor
         canvas.drawText(text, start, end, x + horizontalPadding, y, paint)
         paint.color = oldColor
         paint.style = oldStyle
+        paint.strokeWidth = oldStrokeWidth
     }
 }
 
@@ -631,11 +640,13 @@ class EffectsActivity : AppCompatActivity() {
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
                 text.setSpan(
                     RoundedSlotHighlight(
-                        Color.WHITE,
-                        Color.BLACK,
+                        Color.parseColor("#42F0E3"),
+                        Color.parseColor("#071522"),
+                        Color.parseColor("#946BFF"),
+                        dp(1).toFloat(),
                         dp(5).toFloat(),
                         dp(2).toFloat(),
-                        dp(7).toFloat()
+                        dp(8).toFloat()
                     ),
                     start,
                     end,
