@@ -24,11 +24,11 @@
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_gravity="start|center_vertical"
-                android:background="?attr/selectableItemBackgroundBorderless"
+                android:background="@drawable/bg_secondary_button"
                 android:contentDescription="Назад"
                 android:padding="12dp"
                 android:src="@drawable/ic_arrow_back_24"
-                app:tint="?attr/colorControlNormal" />
+                app:tint="@color/led_accent" />
 
             <TextView
                 android:layout_width="wrap_content"

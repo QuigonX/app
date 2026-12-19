@@ -71,8 +71,7 @@
 
                     <Button
                         android:id="@+id/btnMaxBrightMinus"
-                        style="?android:attr/borderlessButtonStyle"
-                        android:layout_width="44dp"
+                                                android:layout_width="44dp"
                         android:layout_height="40dp"
                         android:minWidth="0dp"
                         android:minHeight="0dp"
