@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/rootLayout"
+    android:background="@drawable/bg_app_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -54,6 +55,13 @@
     </LinearLayout>
 
     <Button
+        android:id="@+id/btnClearSaves"
+        android:background="@drawable/bg_button_secondary"
+        android:drawableStart="@drawable/ic_delete_24"
+        android:drawableTint="@color/mono_white"
+        android:drawablePadding="10dp"
+        android:minHeight="52dp"
+        android:textColor="@color/mono_white"
         android:id="@+id/btnClearSaves"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

@@ -5,14 +5,16 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.graphics.Color
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.RectF
 import android.graphics.drawable.GradientDrawable
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.TextPaint
 import android.text.method.LinkMovementMethod
-import android.text.style.BackgroundColorSpan
 import android.text.style.ClickableSpan
-import android.text.style.ForegroundColorSpan
+import android.text.style.ReplacementSpan
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -43,6 +45,62 @@ import com.example.led_app.effects.Effect6Activity
 import com.example.led_app.effects.Effect7Activity
 import com.example.led_app.effects.Effect8Activity
 import com.example.led_app.effects.Effect9Activity
+
+private class RoundedSlotHighlight(
+    private val backgroundColor: Int,
+    private val textColor: Int,
+    private val horizontalPadding: Float,
+    private val verticalPadding: Float,
+    private val cornerRadius: Float
+) : ReplacementSpan() {
+    override fun getSize(
+        paint: Paint,
+        text: CharSequence,
+        start: Int,
+        end: Int,
+        fm: Paint.FontMetricsInt?
+    ): Int {
+        val padding = verticalPadding.toInt()
+        fm?.let {
+            val metrics = paint.fontMetricsInt
+            it.top = metrics.top - padding
+            it.ascent = metrics.ascent - padding
+            it.descent = metrics.descent + padding
+            it.bottom = metrics.bottom + padding
+        }
+        return (paint.measureText(text, start, end) + horizontalPadding * 2f).toInt()
+    }
+
+    override fun draw(
+        canvas: Canvas,
+        text: CharSequence,
+        start: Int,
+        end: Int,
+        x: Float,
+        top: Int,
+        y: Int,
+        bottom: Int,
+        paint: Paint
+    ) {
+        val oldColor = paint.color
+        val oldStyle = paint.style
+        val textWidth = paint.measureText(text, start, end)
+        val metrics = paint.fontMetrics
+        val rect = RectF(
+            x,
+            y + metrics.ascent - verticalPadding,
+            x + textWidth + horizontalPadding * 2f,
+            y + metrics.descent + verticalPadding
+        )
+        paint.style = Paint.Style.FILL
+        paint.color = backgroundColor
+        canvas.drawRoundRect(rect, cornerRadius, cornerRadius, paint)
+        paint.color = textColor
+        canvas.drawText(text, start, end, x + horizontalPadding, y, paint)
+        paint.color = oldColor
+        paint.style = oldStyle
+    }
+}
 
 class EffectsActivity : AppCompatActivity() {
     private val radioButtons = mutableListOf<RadioButton>()
@@ -571,8 +629,18 @@ class EffectsActivity : AppCompatActivity() {
                 }
             }, start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             if (effect == favoriteCurrentEffect && slot == favoriteCurrentSlot) {
-                text.setSpan(BackgroundColorSpan(Color.YELLOW), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-                text.setSpan(ForegroundColorSpan(Color.BLACK), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                text.setSpan(
+                    RoundedSlotHighlight(
+                        Color.WHITE,
+                        Color.BLACK,
+                        dp(5).toFloat(),
+                        dp(2).toFloat(),
+                        dp(7).toFloat()
+                    ),
+                    start,
+                    end,
+                    Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+                )
             }
         }
         return text

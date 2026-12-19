@@ -3,6 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
+    android:background="@drawable/bg_app_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
@@ -38,23 +39,24 @@
         android:gravity="center"
         android:padding="24dp"
         android:text="Нажмите +, чтобы добавить элемент"
+        android:textColor="@color/mono_muted"
         android:textSize="16sp"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <TextView
+    <ImageButton
         android:id="@+id/btnAdd"
         android:layout_width="56dp"
         android:layout_height="56dp"
         android:background="@drawable/bg_add_button"
         android:contentDescription="Добавить элемент"
-        android:elevation="4dp"
-        android:gravity="center"
-        android:text="+"
-        android:textColor="@android:color/white"
-        android:textSize="32sp"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_add_24"
+        app:tint="@color/mono_black"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_margin="16dp" />

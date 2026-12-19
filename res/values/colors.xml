@@ -2,4 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="mono_black">#FF080808</color>
+    <color name="mono_background">#FF0D0D0D</color>
+    <color name="mono_surface">#FF191919</color>
+    <color name="mono_surface_high">#FF222222</color>
+    <color name="mono_white">#FFF5F5F5</color>
+    <color name="mono_muted">#FF929292</color>
+    <color name="mono_border">#FF383838</color>
+    <color name="favorite_yellow">#FFFFD66E</color>
 </resources>

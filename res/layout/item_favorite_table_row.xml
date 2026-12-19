@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_table_row"
+    android:layout_marginBottom="4dp"
+    android:padding="4dp"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical">
@@ -16,7 +19,7 @@
             android:id="@+id/checkFavoriteFilter"
             android:layout_width="42dp"
             android:layout_height="wrap_content"
-            android:buttonTint="?android:attr/colorControlActivated"
+            android:buttonTint="@color/mono_white"
             android:visibility="visible" />
 
         <TextView
@@ -48,5 +51,5 @@
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="#44888888" />
+        android:background="#FF333333" />
 </LinearLayout>

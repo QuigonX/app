@@ -2,6 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/effect5Root"
+    android:background="@drawable/bg_app_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -16,7 +17,7 @@
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_gravity="start|center_vertical"
-            android:background="?attr/selectableItemBackgroundBorderless"
+            android:background="@drawable/bg_icon_button"
             android:contentDescription="Назад"
             android:padding="12dp"
             android:src="@drawable/ic_arrow_back_24"
@@ -39,7 +40,7 @@
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="Избранное"
             android:padding="12dp"
-            android:src="@drawable/ic_star_24"
+            android:src="@drawable/ic_star_sparkle_24"
             app:tint="@color/favorite_star_tint" />
     </FrameLayout>
 

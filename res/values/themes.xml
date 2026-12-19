@@ -1,9 +1,87 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Led_app" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Led_app" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/mono_white</item>
+        <item name="colorOnPrimary">@color/mono_black</item>
+        <item name="colorSecondary">@color/mono_white</item>
+        <item name="colorOnSecondary">@color/mono_black</item>
+        <item name="colorSurface">@color/mono_surface</item>
+        <item name="colorOnSurface">@color/mono_white</item>
+        <item name="colorSurfaceVariant">@color/mono_surface_high</item>
+        <item name="colorOnSurfaceVariant">@color/mono_muted</item>
+        <item name="colorBackground">@color/mono_background</item>
+        <item name="colorOnBackground">@color/mono_white</item>
+        <item name="colorOutline">@color/mono_border</item>
+        <item name="colorControlNormal">@color/mono_muted</item>
+        <item name="colorControlActivated">@color/mono_white</item>
+        <item name="android:colorAccent">@color/mono_white</item>
+        <item name="android:textColorPrimary">@color/mono_white</item>
+        <item name="android:textColorSecondary">@color/mono_muted</item>
+        <item name="android:windowBackground">@drawable/bg_app_background</item>
+        <item name="android:statusBarColor">@color/mono_black</item>
+        <item name="android:navigationBarColor">@color/mono_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:buttonStyle">@style/Widget.Led.Button</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.Led.StepButton</item>
+        <item name="android:spinnerStyle">@style/Widget.Led.Spinner</item>
+        <item name="android:seekBarStyle">@style/Widget.Led.SeekBar</item>
+        <item name="materialButtonStyle">@style/Widget.Led.MaterialButton</item>
     </style>
-
     <style name="Theme.Led_app" parent="Base.Theme.Led_app" />
+    <style name="Widget.Led.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/mono_black</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="Widget.Led.StepButton">
+        <item name="android:background">@drawable/bg_step_button</item>
+        <item name="android:textColor">@color/mono_white</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minWidth">42dp</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <style name="Widget.Led.MaterialButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/mono_white</item>
+        <item name="android:textColor">@color/mono_black</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">@color/mono_white</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="Widget.Led.Spinner">
+        <item name="android:background">@drawable/bg_spinner</item>
+        <item name="android:popupBackground">@drawable/bg_spinner_popup</item>
+        <item name="android:dropDownVerticalOffset">4dp</item>
+        <item name="android:spinnerMode">dropdown</item>
+        <item name="android:dropDownSelector">?attr/selectableItemBackground</item>
+    </style>
+    <style name="Widget.Led.SeekBar">
+        <item name="android:progressDrawable">@drawable/bg_seekbar_track</item>
+        <item name="android:thumb">@drawable/bg_seekbar_thumb</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:minHeight">28dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
 </resources>
