@@ -31,8 +31,6 @@
     </style>
     <style name="Theme.Led_app" parent="Base.Theme.Led_app" />
 
-    <!-- Base parent for the custom widget styles below. -->
-    <style name="Widget.Led" />
     <style name="LedButton">
         <item name="android:background">@drawable/bg_button_primary</item>
         <item name="android:textColor">@color/mono_black</item>
